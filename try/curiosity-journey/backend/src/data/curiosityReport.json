@@ -1,0 +1,138 @@
+{
+    "reports": [
+        {
+            "student": {
+                "name": "sanu",
+                "studentId": "45678",
+                "course": "F-D-Engineering",
+                "cohort": "F-D-Engineering"
+            },
+            "curiosityIndex": 52.0,
+            "dimensions": [
+                {
+                    "id": "exploratory",
+                    "name": "Exploratory",
+                    "score": 65,
+                    "description": "Explores unfamiliar ideas, tools, and perspectives."
+                },
+                {
+                    "id": "analytical",
+                    "name": "Analytical",
+                    "score": 46,
+                    "description": "Examines evidence and works through questions methodically."
+                },
+                {
+                    "id": "problem-detection",
+                    "name": "Problem Detection",
+                    "score": 43,
+                    "description": "Identifies risks, missing requirements, and potential failures."
+                },
+                {
+                    "id": "concept-connections",
+                    "name": "Concept Connections",
+                    "score": 46,
+                    "description": "Connects ideas across topics and applies learning in new contexts."
+                },
+                {
+                    "id": "question-progression",
+                    "name": "Question Progression",
+                    "score": 50,
+                    "description": "Builds on initial questions to investigate ideas more deeply."
+                },
+                {
+                    "id": "reflective",
+                    "name": "Reflective",
+                    "score": 62,
+                    "description": "Reflects on learning and uses feedback to guide next steps."
+                }
+            ],
+            "statistics": [
+                {
+                    "value": 0,
+                    "label": "Questions explored"
+                },
+                {
+                    "value": 0,
+                    "label": "Concept connections"
+                },
+                {
+                    "value": 0,
+                    "label": "Problem scenarios"
+                },
+                {
+                    "value": 6,
+                    "label": "Curiosity dimensions"
+                }
+            ],
+            "mentorFeedback": "keep growing",
+            "lastSaved": "2026-11-04T10:49:07.253442+05:30"
+        },
+        {
+            "student": {
+                "name": "Ajay",
+                "studentId": "12",
+                "course": "FDE",
+                "cohort": "FDE"
+            },
+            "curiosityIndex": 42.0,
+            "dimensions": [
+                {
+                    "id": "exploratory",
+                    "name": "Exploratory",
+                    "score": 47,
+                    "description": "Explores unfamiliar ideas, tools, and perspectives."
+                },
+                {
+                    "id": "analytical",
+                    "name": "Analytical",
+                    "score": 46,
+                    "description": "Examines evidence and works through questions methodically."
+                },
+                {
+                    "id": "problem-detection",
+                    "name": "Problem Detection",
+                    "score": 52,
+                    "description": "Identifies risks, missing requirements, and potential failures."
+                },
+                {
+                    "id": "concept-connections",
+                    "name": "Concept Connections",
+                    "score": 0,
+                    "description": "Connects ideas across topics and applies learning in new contexts."
+                },
+                {
+                    "id": "question-progression",
+                    "name": "Question Progression",
+                    "score": 52,
+                    "description": "Builds on initial questions to investigate ideas more deeply."
+                },
+                {
+                    "id": "reflective",
+                    "name": "Reflective",
+                    "score": 54,
+                    "description": "Reflects on learning and uses feedback to guide next steps."
+                }
+            ],
+            "statistics": [
+                {
+                    "value": 0,
+                    "label": "Questions explored"
+                },
+                {
+                    "value": 0,
+                    "label": "Concept connections"
+                },
+                {
+                    "value": 0,
+                    "label": "Problem scenarios"
+                },
+                {
+                    "value": 6,
+                    "label": "Curiosity dimensions"
+                }
+            ],
+            "mentorFeedback": "keep growing",
+            "lastSaved": "2026-11-04T12:38:35.267627+05:30"
+        }
+    ]
+}
